@@ -1,0 +1,140 @@
+/* =========================
+   Tailwind CSS Global Styles
+   ========================= */
+
+/* Tailwind Directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================
+   CSS Variables (Design System)
+   ========================= */
+@layer base {
+  :root {
+    /* Core colors */
+    --background: 0 0% 100%;
+    --foreground: 180 10% 15%;
+
+    /* Card */
+    --card: 0 0% 100%;
+    --card-foreground: 180 10% 15%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 180 10% 15%;
+
+    /* Primary */
+    --primary: 173 58% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary */
+    --secondary: 142 76% 36%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted */
+    --muted: 180 10% 95%;
+    --muted-foreground: 180 10% 45%;
+
+    /* Accent */
+    --accent: 38 92% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border & Input */
+    --border: 180 10% 90%;
+    --input: 180 10% 90%;
+    --ring: 173 58% 39%;
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    /* Success */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    /* Chart Colors */
+    --chart-1: 173 58% 39%;
+    --chart-2: 142 76% 36%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 200 80% 60%;
+    --chart-5: 280 60% 60%;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* Dark Mode */
+  .dark {
+    --background: 180 10% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 180 10% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 180 10% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 173 58% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 142 76% 36%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 180 10% 15%;
+    --muted-foreground: 180 10% 65%;
+
+    --accent: 38 92% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 180 10% 20%;
+    --input: 180 10% 20%;
+    --ring: 173 58% 39%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --chart-1: 173 58% 39%;
+    --chart-2: 142 76% 36%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 200 80% 60%;
+    --chart-5: 280 60% 60%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* =========================
+     Global Styles
+     ========================= */
+
+  /* Use plain CSS instead of @apply for global borders */
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: system-ui, sans-serif;
+  }
+}
